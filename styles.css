@@ -1929,3 +1929,11 @@ input[type="range"] {
     scroll-behavior: auto !important;
   }
 }
+
+#download-panel { width:min(430px,92vw); margin:auto; padding:30px; border:none; border-radius:20px; background:white; color:var(--text-primary); }
+#download-panel::backdrop { background:rgb(15 22 36 / 60%); backdrop-filter:blur(6px); }
+#download-panel h2 { margin-top:10px; }
+#download-panel p { color:var(--text-secondary); line-height:1.65; margin:14px 0; }
+#download-panel input { width:100%; margin:8px 0; padding:13px 14px; font-size:16px; border:1px solid var(--border-strong); border-radius:10px; }
+#download-panel #download-status { min-height:22px; color:var(--accent-deep); font-size:14px; }
+#download-panel button, button[data-download] { cursor:pointer; }
