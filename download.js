@@ -1,5 +1,5 @@
 (() => {
-  const server = "https://REPLACE_WITH_WORKER_HOST";
+  const server = "https://fabriccolor-access.fabriccolor-gzx5418.workers.dev";
   const panel = document.querySelector("#download-panel");
   if (location.protocol !== "https:" || server.includes("REPLACE_")) {
     panel.remove();
